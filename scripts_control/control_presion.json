@@ -1,0 +1,6 @@
+{
+  "titulo": "Control de presión",
+  "autor": "Daniel Valenzuela",
+  "intencion": "Simular durante diez lecturas la respuesta del sistema ante distintos niveles de presión. Si alcanza el nivel crítico, detener la simulación.",
+  "resultado": "Muestra las lecturas, las acciones de control y la presión final."
+}

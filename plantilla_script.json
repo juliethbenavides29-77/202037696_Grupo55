@@ -1,0 +1,6 @@
+{
+  "titulo": "Nombre descriptivo del script",
+  "autor": "Nombre y apellido del integrante",
+  "intencion": "Explica qué problema resuelve o qué proceso realiza el script.",
+  "resultado": "Describe qué salida o información presenta al ejecutarse."
+}

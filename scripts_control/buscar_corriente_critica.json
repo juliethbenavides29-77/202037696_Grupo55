@@ -1,0 +1,6 @@
+{
+  "titulo": "Búsqueda de corriente crítica",
+  "autor": "Daniel Valenzuela",
+  "intencion": "Buscar un valor en el historial de corriente usando un conjunto para consultar rápidamente si existe y determinar si supera el límite crítico.",
+  "resultado": "Indica si el valor está en el historial y genera una alerta cuando supera 25.0."
+}
