@@ -1,0 +1,6 @@
+{
+  "titulo": "Consulta de registros del sensor MPU6050",
+  "autor": "Juan David Ríos Garavito",
+  "intencion": "Consultar de forma segura un diccionario de registros del acelerómetro y giroscopio MPU6050 usando la dirección hexadecimal o el nombre del registro.",
+  "resultado": "Muestra la dirección, descripción, nombre del registro, máscara de bits y tasa de muestreo asociada. Permite hasta cinco consultas o salir escribiendo 'salir'."
+}
