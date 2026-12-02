@@ -1,0 +1,6 @@
+{
+  "titulo": "Sistema de bombeo hidroeléctrico",
+  "autor": "Julieth Alexandra Benavides Ortiz",
+  "intencion": "Simular el control del nivel de un tanque: activar la bomba cuando el nivel es bajo, mantener el funcionamiento normal y apagarla cuando el nivel es alto. También detectar lecturas de sensor en los extremos.",
+  "resultado": "Muestra las acciones de control por ciclo e informa el ciclo y el último nivel medido al finalizar."
+}

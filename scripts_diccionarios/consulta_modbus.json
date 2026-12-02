@@ -1,0 +1,6 @@
+{
+  "titulo": "Consulta de registros Modbus",
+  "autor": "Daniel Valenzuela",
+  "intencion": "Consultar las características de un registro Modbus a partir de su código hexadecimal.",
+  "resultado": "Muestra la variable, unidad, multiplicador y tipo del registro, con un máximo de tres intentos."
+}

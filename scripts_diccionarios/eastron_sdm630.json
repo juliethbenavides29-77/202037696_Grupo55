@@ -1,0 +1,6 @@
+{
+  "titulo": "Analizador eléctrico Eastron SDM630",
+  "autor": "Julieth Alexandra Benavides Ortiz",
+  "intencion": "Consultar de forma segura un diccionario anidado de registros eléctricos usando la dirección hexadecimal o el nombre del registro.",
+  "resultado": "Muestra la dirección, descripción, fase, formato de dato y umbral de alarma. Limita la consulta a cinco intentos."
+}
