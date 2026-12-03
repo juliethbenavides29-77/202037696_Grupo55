@@ -1,0 +1,6 @@
+{
+  "titulo": "Gestión de voltaje en banco de baterías (INA219)",
+  "autor": "Sharon Vivian Bolaños Campo",
+  "intencion": "Simular el monitoreo del voltaje de un banco de baterías de 24 V con el sensor INA219, aplicando protecciones por sobretensión, descarga, flotación y exceso de voltaje.",
+  "resultado": "Muestra el voltaje medido en cada ciclo y la protección aplicada. Con el voltaje inicial de 31 V detecta sobretensión extrema, abre el fusible y finaliza el monitoreo; el muestreo se limita a 50 ciclos."
+}
