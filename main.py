@@ -1,5 +1,6 @@
 """Menú integrador del Grupo 55."""
 
+
 import importlib.util
 import json
 from pathlib import Path
@@ -84,6 +85,7 @@ def mostrar_arbol(pares):
             carpeta_actual = carpeta
 
         print(f"    {indice}. {par['metadata']['titulo']}")
+
 
 def ejecutar_par(par):
     metadata = par["metadata"]

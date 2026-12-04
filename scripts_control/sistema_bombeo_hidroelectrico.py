@@ -1,10 +1,6 @@
-"""Simulación del sistema de bombeo hidroeléctrico.
+"""Simulación del sistema de bombeo hidroeléctrico."""
 
-Escenario 3 de la Tarea 2: control del nivel de un tanque medido con
-un sensor ultrasónico. Autora: Julieth Alexandra Benavides Ortiz.
-"""
 
-# Límite de seguridad para evitar un bucle infinito
 MAX_CICLOS = 38
 
 
