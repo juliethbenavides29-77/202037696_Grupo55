@@ -1,4 +1,4 @@
-# ESCENARIO 5: Gestión de Voltaje en Banco de Baterías de Nodo UNAD (Sensor INA219)
+# Gestión de Voltaje en Banco de Baterías de Nodo (Sensor INA219)
 # Autor: Sharon Vivian Bolaños Campo
 # Grupo 55
 # Sensor asignado: INA219

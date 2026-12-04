@@ -1,8 +1,5 @@
-"""Consulta de registros del sensor MPU6050.
+"""Consulta de registros del sensor MPU6050."""
 
-Transcripción del script incluido en el informe individual de la Tarea 3.
-Autor: Juan David Ríos Garavito.
-"""
 
 registro_mpu = {
     "0x3b": {
@@ -55,18 +52,18 @@ def consultar():
             break
 
         consultas += 1
-        direccion = normalizar(entrada)
-        registro = registro_mpu.get(direccion) if direccion else None
+        dir = normalizar(entrada)
+        reg = registro_mpu.get(dir) if dir else None
 
-        if registro is None:
+        if reg is None:
             print(f"[ERROR] Registro '{entrada.strip()}' no encontrado.")
         else:
             print("\n--- Especificaciones del registro ---")
-            print(f"Direccion       : {direccion[:2] + direccion[2:].upper()}")
-            print(f"Descripcion     : {DESCRIPCIONES.get(direccion, 'N/D')}")
-            print(f"Nombre          : {registro.get('register_name', 'N/D')}")
-            print(f"Mascara de bits : 0x{registro.get('bit_mask', 0):02X}")
-            print(f"Tasa asociada   : {registro.get('sampling_rate', 'N/D')} Hz")
+            print(f"Direccion       : {dir[:2] + dir[2:].upper()}")
+            print(f"Descripcion     : {DESCRIPCIONES.get(dir, 'N/D')}")
+            print(f"Nombre          : {reg.get('register_name', 'N/D')}")
+            print(f"Mascara de bits : 0x{reg.get('bit_mask', 0):02X}")
+            print(f"Tasa asociada   : {reg.get('sampling_rate', 'N/D')} Hz")
 
         print(f"Consultas restantes: {MAX_CONSULTAS - consultas}")
 
@@ -74,7 +71,6 @@ def consultar():
 
 
 def ejecutar():
-    """Punto de entrada que usa el menú integrador (main.py)."""
     consultar()
 
 

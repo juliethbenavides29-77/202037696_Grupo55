@@ -1,8 +1,5 @@
-"""Consulta de registros del analizador eléctrico Eastron SDM630.
+"""Consulta de registros del analizador eléctrico Eastron SDM630."""
 
-Diccionario de la Tarea 3: mapa de memoria Modbus del medidor.
-Autora: Julieth Alexandra Benavides Ortiz.
-"""
 
 # BLOQUE 1: MAPA DE MEMORIA
 # Cada clave es la dirección hexadecimal del registro Modbus y su
